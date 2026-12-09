@@ -22,7 +22,7 @@ mostly interested in tech and software, pro vibecoder
 
 ### stuff i've made
 
-* [**ICRALauncher**](https://raw.githubusercontent.com/icreaterandomapps/icreaterandomapps/refs/heads/main/GitHubLauncher.exe) - my github projects launcher, made in c (if a error of smartscreen appears, click more info > run anyway. this appears cuz the app is unsigned)
+* [**ICRALauncher**](https://raw.githubusercontent.com/icreaterandomapps/icreaterandomapps/refs/heads/main/GitHubLauncher.exe) - my github projects launcher (if a error of smartscreen appears, click more info > run anyway. happens cuz unsigned)
 * [**PaperOS**](https://github.com/icreaterandomapps/PaperOS) — custom x86 GUI OS built from scratch: no linux, no other os base, just C, MinGW and Python
 * [**Emuify**](https://github.com/icreaterandomapps/Emuify) — Android emulator based on googles REAL emulator
 * [**XP43**](https://github.com/icreaterandomapps/XP43) — windows xp in just 43 MB
