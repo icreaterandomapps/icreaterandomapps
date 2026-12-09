@@ -9,7 +9,7 @@ mostly interested in tech and software, pro vibecoder
 
 <img src="divider.svg" width="100%">
 
-### about me
+### [aboutme.exe](https://github.com/icreaterandomapps/icreaterandomapps/raw/refs/heads/main/aboutme.exe) *(click to download secret exe!)*
 
 * the username is literal — i create random apps
 * based in iran
